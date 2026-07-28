@@ -1,15 +1,13 @@
-const navbar = document.querySelector(".navbar");
+const header = document.querySelector(".top-bar");
 
-window.addEventListener("scroll", function () {
+window.onscroll = () => {
 
-    if (window.scrollY > 100) {
+    const scrollPos = window.pageYOffset;
 
-        navbar.classList.add("active");
-
+    if (scrollPos >= 100) {
+        header.classList.add("active");
     } else {
-
-        navbar.classList.remove("active");
-
+        header.classList.remove("active");
     }
 
-});
+};
