@@ -10,7 +10,7 @@ body{
 }
 
 
-.navbar{
+.top-bar{
     position:fixed;
     top:150px;
     left:50%;
@@ -22,18 +22,15 @@ body{
     padding:15px 25px;
     color:black;
     background:transparent;
-    border-radius:20px;
+    border-radius:25px;
     box-shadow:none;
     transition:0.4s;
 }
-
-
 
 .text{
     font-size:24px;
   font-weight:bold;
 }
-
 
 .contact-btn button{
     padding:5px 40px;
@@ -56,28 +53,28 @@ body{
     display:flex;
     justify-content:center;
     align-items:center;
-    font-size:12px;
+    font-size:10px;
 }
 
 h1{
     color: grey;
 }
 
-.space{
+.content-space{
     height:45vh;
 }
 
-.navbar.active{
+.top-bar.active{
     background:black;
     color:white;
     box-shadow:0 8px 20px rgba(0,0,0,0.15);
 }
 
-.navbar.active .contact-btn button{
+.top-bar.active .contact-btn button{
     background:white;
     color:black;
 }
 
-.navbar.active .menu-icon img{
+.top-bar.active .menu-icon img{
     filter:brightness(0) invert(1);
 }
